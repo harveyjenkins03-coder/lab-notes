@@ -5,7 +5,7 @@ did, the numbers, what I decided and what did not work.
 
 | Note | In one line |
 |---|---|
-| [Training a style LoRA and testing whether it helped](notes/style-lora-blind-test.md) | Our own LoRA won for people and interface frames on a blind page, lost for creatures, and the automated gates did not see either. |
+| [Training a style LoRA and testing whether it helped](notes/style-lora-blind-test.md) | The LoRA I trained won for people and interface frames on a blind page, lost for creatures, and the automated gates did not see either. |
 | [A rented graphics card against my own PC](notes/rented-gpu-vs-own-pc.md) | 1.8 s an image against 12.9 s for the same pictures, and an upgraded setup that a blind reviewer did not rate higher. |
 | [Tuning a local model on my PC](notes/local-models-on-my-hardware.md) | Load settings measured one at a time, and why the limit was the model build, not the settings. |
 | [A personal knowledge store on Postgres](notes/postgres-knowledge-store.md) | One writer, revisions, timed restores, and search that went from 0.71 to 0.82 recall without a reranker. |
